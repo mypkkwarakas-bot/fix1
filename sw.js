@@ -1,5 +1,5 @@
-const CACHE = 'ovo-beranda-pwa-v8';
-const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-192.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png', './icons/badge-96.png'];
+const CACHE = 'ovo-beranda-pwa-v9';
+const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-192.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png', './icons/badge-96.png', './ovo-login-flow/index.html', './ovo-login-flow/style.css', './ovo-login-flow/script.js', './ovo-login-flow/assets/logo-ovo.png', './ovo-login-flow/assets/illustration-hand.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting()));
 });

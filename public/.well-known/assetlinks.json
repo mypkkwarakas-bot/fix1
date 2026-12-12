@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.vercel.ovoindonesiabysuperbank.twa",
+      "sha256_cert_fingerprints": [
+        "3F:EE:BF:8D:4D:DD:4E:1F:CA:20:9F:FB:91:5B:8D:B8:10:14:7E:AA:EB:E6:2D:7D:F5:BD:85:F8:A2:98:AE:2E"
+      ]
+    }
+  }
+]
